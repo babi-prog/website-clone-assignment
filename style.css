@@ -1,0 +1,174 @@
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background-color: #ffffff;
+  color: #212529;
+}
+
+.brand-logo {
+  width: 50px;
+  height: 50px;
+}
+
+.nav-menu .nav-link {
+  font-size: 14px;
+  letter-spacing: 1.2px;
+  margin-right: 12px;
+}
+
+.nav-menu .nav-link:hover,
+.store-link:hover {
+  color: #00754a !important;
+}
+
+.store-link {
+  font-size: 14px;
+}
+
+.nav-btn {
+  font-size: 14px;
+}
+
+.coffee-order-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 18px 24px;
+  background-color: #006242;
+  color: #ffffff;
+  text-align: center;
+}
+
+.coffee-order-banner h2 {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.coffee-order-banner a {
+  display: inline-block;
+  padding: 2px 12px;
+  border: 2px solid #ffffff;
+  border-radius: 50px;
+  background-color: transparent;
+  color: #ffffff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.25s, box-shadow 0.25s;
+}
+
+.coffee-order-banner a:hover {
+  background-color: #00422c;
+}
+
+.coffee-order-banner a:focus-visible {
+  outline: 2px solid #00754a;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 2px #ffffff;
+}
+
+.hero-wrapper {
+  max-width: 1440px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-box {
+  background-color: #1e3932;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  min-height: 500px;
+  max-height: 620px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-content {
+  max-width: 480px;
+}
+
+.hero-title {
+  font-size: 46px;
+  line-height: 1.2;
+}
+
+.hero-text {
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+.footer-container {
+  max-width: 1440px;
+}
+
+.footer-heading {
+  font-size: 18px;
+  color: #000000;
+}
+
+.footer-list li {
+  margin-bottom: 14px;
+}
+
+.footer-list a {
+  text-decoration: none;
+  color: #6c757d;
+  font-size: 15px;
+}
+
+.footer-list a:hover {
+  color: #000000;
+}
+
+.social-icons a {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #212529;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.social-icons a:hover {
+  background-color: #00754a;
+}
+
+.legal-links li {
+  margin-bottom: 10px;
+}
+
+.legal-links a {
+  text-decoration: none;
+  color: #212529;
+  font-size: 15px;
+}
+
+.legal-links a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .coffee-order-banner h2 {
+    font-size: 20px;
+  }
+
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-text {
+    font-size: 17px;
+  }
+
+  .hero-img {
+    min-height: 320px;
+  }
+}
